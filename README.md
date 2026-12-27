@@ -4,7 +4,7 @@
 
 # 🚀 ZeroCost-Architect: Free Autonomous Coding & QA Agent
 
-[![Open In Colab](https://google.com)](https://google.com<YOUR_USERNAME>/<YOUR_REPO>/blob/main/ZeroCost_Architect.ipynb)
+[![Open In Colab](https://google.com)](https://google.com<VishalZge>/<ZeroCost-Architect>/blob/main/ZeroCost_Architect.ipynb)
 ![License: MIT](https://shields.io)
 ![Python 3.10+](https://shields.io)
 
